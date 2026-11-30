@@ -458,7 +458,7 @@ hcd_analysis/predictor.py     the public predictor: load a model, predict per-cl
 hcd_analysis/likelihood.py    the Gaussian P1D likelihood and the reading and writing of data sets
 hcd_analysis/check_release.py checking an installed model release (python -I -m hcd_analysis.check_release)
 hcd_analysis/                 the catalogue, P1D and CDDF pipeline (catalog.py, p1d.py, cddf.py, ...)
-hcd_analysis/emulator/        the JAX/Equinox emulator and its research inference (see its own README)
+hcd_analysis/emulator/        the JAX/Equinox emulator and its research inference
 hcd_analysis/cli/run.py       the `hcd` command-line entry point
 examples/                     the mock-recovery example (examples/mock_recovery.py)
 model_package/                the companion package hcd-priya-models (the trained models; data only)
