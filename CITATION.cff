@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: >-
-  If you use this software, please cite it as below, and cite Ho et al. (2026), the analysis it continues.
+  If you use this software, please cite the paper on it (the preferred citation below), and cite Ho et al. (2026),
+  the analysis it continues.
 type: software
 title: "hcd_priya: A High-Column-Density Absorber Emulator for Lyman-α Forest Cosmology"
 authors:
@@ -15,6 +16,23 @@ version: 1.0.1
 # date-released: RELEASE_DATE (the day of publication)
 license: MIT
 repository-code: "https://github.com/jibanCat/hcd_priya"
+preferred-citation:
+  type: article
+  title: "hcd_priya: A High-Column-Density Absorber Emulator for Lyman-α Forest Cosmology"
+  authors:
+    - given-names: Ming-Feng
+      family-names: Ho
+    - given-names: Shreyanshi
+      family-names: Garg
+    - given-names: Camille
+      family-names: Avestruz
+  year: 2026
+  journal: arXiv e-prints
+  url: "https://arxiv.org/abs/2611.36689"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.36689"
+      description: The arXiv preprint
 references:
   - type: article
     title: >-

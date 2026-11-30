@@ -24,7 +24,8 @@ v1.0.0.
 
 ### Changed
 - `CITATION.cff` lists the three authors of the manuscript on `hcd_priya`: Ming-Feng Ho, Shreyanshi Garg and
-  Camille Avestruz.
+  Camille Avestruz. It names the paper on `hcd_priya`, arXiv:2611.36689, as the preferred citation, and
+  `README.md` gives the paper beside the pointer to the file.
 - `hcd report` no longer writes the page `p1d_definition.md` into its output folder. The other outputs of the
   command are unchanged.
 - The docstring of `hcd_analysis/p1d.py` says that the module is the P1D of the catalogue pipeline (cyclic

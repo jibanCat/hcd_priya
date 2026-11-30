@@ -209,6 +209,7 @@ hcd_priya is the continuation of the analysis of Ho et al. 2026,
 power spectra", JCAP 2026 (07) 094
 ([doi:10.1088/1475-7516/2026/07/094](https://doi.org/10.1088/1475-7516/2026/07/094),
 [arXiv:2509.18271](https://arxiv.org/abs/2509.18271)). How to cite the software: [`CITATION.cff`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/CITATION.cff).
+The paper on hcd_priya: Ho, Garg & Avestruz 2026 ([arXiv:2611.36689](https://arxiv.org/abs/2611.36689)).
 <!-- docs:about:end -->
 
 ---
