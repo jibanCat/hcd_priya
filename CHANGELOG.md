@@ -2,6 +2,42 @@
 
 All notable changes to hcd_priya. Versions follow `hcd_analysis.__version__`.
 
+## 1.0.1 (RELEASE_DATE)
+
+A release of the code package only. The trained model is unchanged: `hcd-priya` 1.0.1 requires
+`hcd-priya-models` 1.0.0, and a prediction of the published model is the same as with 1.0.0. The files of the
+model record (the release archive, the reference predictions and the example download) stay on the GitHub release
+v1.0.0.
+
+### Added
+- A tutorial notebook for new users, `notebooks/tutorial/hcd_priya_tutorial.ipynb`, in three parts: the scientific
+  motivation, the emulator's predictions, and the public likelihood on the mock of the example. It is committed
+  with its outputs and runs in a clone of the repository with `pip install "hcd-priya[tutorials]"`. The CI job
+  "Format" checks the format of its code cells (`tools/ci/check_notebook_format.py`).
+- A summary table of the comparison with the Gaussian-process emulator on the mock of the example: the posterior
+  mean and standard deviation of the eleven sampled parameters for the two fits, with a script that recomputes the
+  two numbers of the comparison from the table and a provenance file
+  (`docs/figures/mock_recovery_gp_comparison/`). The chains are not published.
+- Tests of the stated conventions against the code, without a model (`tests/test_science_definitions.py`), and a
+  lint of the documentation: no page names a removed document, and the pages that state a convention agree
+  (`tests/test_docs_integrity.py`).
+
+### Changed
+- `CITATION.cff` lists the three authors of the manuscript on `hcd_priya`: Ming-Feng Ho, Shreyanshi Garg and
+  Camille Avestruz.
+- `hcd report` no longer writes the page `p1d_definition.md` into its output folder. The other outputs of the
+  command are unchanged.
+- The docstring of `hcd_analysis/p1d.py` says that the module is the P1D of the catalogue pipeline (cyclic
+  wavenumber, each subset normalised by its own mean flux) and not the code behind the class spectra of the
+  released model, which is `hcd_analysis/priya_p1d.py`. `docs/pipeline.md` says the same and is shortened.
+
+### Removed
+- Nine documents that were superseded or described work outside this release: `docs/analysis.md`,
+  `docs/clustering_definitions.md`, `docs/figure_guide.md`, `docs/hcd_mf_analysis.md`,
+  `docs/multipole_jacobian_explained.md`, `docs/p1d_definition.md`, `docs/release_format.md`,
+  `hcd_analysis/emulator/README.md` (it was shipped inside the package) and
+  `figures/analysis/06_performance_walkthrough/README.md`. Pointers to them in docstrings and comments are removed.
+
 ## 1.0.0 (2026-11-19)
 
 ### Fixed
