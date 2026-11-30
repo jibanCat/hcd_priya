@@ -266,8 +266,8 @@ How the finder works, its settings and its products are in
 Drawn by the scripts in [`scripts/figures/`](https://github.com/jibanCat/hcd_priya/tree/v1.0.1/scripts/figures); the data files are in
 [`docs/figures/data/`](https://github.com/jibanCat/hcd_priya/tree/v1.0.1/docs/figures/data). The class-ratio figure regenerates from the repository alone. The dN/dX
 and CDDF figures need a model with an incidence record; their measured points and the 60
-design points of their bands are in the repository. The model figures are drawn from the model release of this
-version. The full captions and what each figure does not test:
+design points of their bands are in the repository. The model figures are drawn from the published model release
+(1.0.0). The full captions and what each figure does not test:
 [`docs/model_figures.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/model_figures.md). That page also shows the model's held-out prediction residual of
 the class P1D against wavenumber and redshift, and per held-out simulation
 (`scripts/figures/fig_p1d_validation.py`): empirical validation diagnostics, not calibrated predictive
