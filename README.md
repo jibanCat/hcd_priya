@@ -335,8 +335,8 @@ scope, with the rest of the research code (the catalogue pipeline and training).
 Not in this release:
 
 - **No fit to measured data is supported:** the example fits a simulated mock; any fit to a measurement is the
-  user's, with the data likelihood as documented. The research fits (Stages 3 and 4 of
-  [`docs/pipeline.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/pipeline.md); [`tests/DEFERRED.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tests/DEFERRED.md)) are not part of the release.
+  user's, with the data likelihood as documented. The research fits
+  ([`tests/DEFERRED.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tests/DEFERRED.md)) are not part of the release.
 - **No HCD fitting, and no model of how the HCD content changes with redshift.** `add_hcd` evaluates any physical
   amplitudes, one per class per redshift, and fits nothing; the incidence law and its priors are research code.
 - **No prediction between snapshot redshifts.** Predictions exist at z = 2.0, 2.2, ..., 5.4 only; an LF+MF prediction
