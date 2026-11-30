@@ -389,11 +389,14 @@ def test_the_script_names_the_five_items_of_the_download_each_with_a_sha256():
     assert ex.DOWNLOAD_ENV == "HCD_PRIYA_EXAMPLE_DOWNLOAD"
     doc = " ".join(ex.__doc__.split())
     assert "published with the model release" in doc and "not yet published" not in doc.lower()
-    # the archive of the download: an https URL on the release of this version, and the sha256 of the archive
-    import hcd_analysis
+    # the archive of the download: an https URL on the GitHub release that holds the model record, which is the
+    # release of the model's version (a release of the code alone does not carry the record again), and the
+    # sha256 of the archive
+    from hcd_analysis.published_models import MODELS
 
+    (model,) = MODELS
     assert ex.DOWNLOAD_URL == (
-        f"https://github.com/jibanCat/hcd_priya/releases/download/v{hcd_analysis.__version__}/"
+        f"https://github.com/jibanCat/hcd_priya/releases/download/v{model['version']}/"
         "hcd_priya_example_download.tar.gz"
     )
     assert re.fullmatch(r"[0-9a-f]{64}", ex.DOWNLOAD_ARCHIVE_SHA256)

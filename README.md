@@ -131,7 +131,7 @@ own wavenumbers lie below 1e-3 s/km, where training gave less weight (`k_downwei
 - **Where the model comes from.** The trained model is in a companion package, `hcd-priya-models`, which `hcd-priya`
   requires and pip installs with it. Nothing is downloaded when you load it;
   [Models and data](#models-and-data) says what `load_published` checks. The same model is also published as
-  files, on the [GitHub release of this version](https://github.com/jibanCat/hcd_priya/releases/tag/v1.0.0); with a release's files
+  files, on the GitHub release of the model, [v1.0.0](https://github.com/jibanCat/hcd_priya/releases/tag/v1.0.0); with a release's files
   in hand, it loads from its directory and the sha256 published with it:
 
   ```python
@@ -383,7 +383,7 @@ the sha256 that `hcd-priya` itself lists for that model version (`hcd_analysis/p
 published model the digest comes from the code package, never from the model package, so changed model files are
 refused, and so is a model version this version of the code does not list. That list holds the model release that
 `pyproject.toml` pins: the LF+MF model published with this version of the code. Its files (the release archive,
-the reference predictions and the example download) are on the [GitHub release of this version](https://github.com/jibanCat/hcd_priya/releases/tag/v1.0.0).
+the reference predictions and the example download) are on the GitHub release of the model, [v1.0.0](https://github.com/jibanCat/hcd_priya/releases/tag/v1.0.0).
 `hp.load_release(release_dir, sha256)` loads a release whose files you hold yourself. To check a model from a fresh
 install, run `python -I -m hcd_analysis.check_release --published`, or with `RELEASE_DIR SHA256` for a release
 directory (`-I` keeps a clone in the current directory out of the import path, so the installation is what is

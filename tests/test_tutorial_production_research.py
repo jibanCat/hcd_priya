@@ -67,7 +67,7 @@ def test_the_runner_refuses_a_malformed_tutorial(tmp_path):
 
 # ---------------------------- the library version that carries the D5 rules (PU-0522; R3 delta d1, pre-merge P-M1)
 # It reads pyproject.toml and docs/, so it lives in this source-tier file (the wheel tier copies only tests/).
-D5_VERSION = "1.0.0"
+D5_VERSION = "1.0.0"  # the first version that carries the rules; later versions keep them
 
 
 def _pyproject_version_source(text):
@@ -83,10 +83,11 @@ def _pyproject_version_source(text):
     return "dynamic", attr.group(1) if attr else None
 
 
-def test_the_library_version_is_the_one_the_docs_name_for_the_d5_rules():
+def test_the_docs_name_the_first_version_of_the_d5_rules_and_this_version_is_not_earlier():
     import hcd_analysis
 
-    assert hcd_analysis.__version__ == D5_VERSION
+    as_numbers = lambda version: tuple(int(part) for part in version.split("."))
+    assert as_numbers(hcd_analysis.__version__) >= as_numbers(D5_VERSION)
     kind, value = _pyproject_version_source(open(os.path.join(REPO, "pyproject.toml")).read())
     assert (kind, value) in (("static", D5_VERSION), ("dynamic", "hcd_analysis.__version__")), (
         kind,
@@ -101,9 +102,9 @@ def test_the_library_version_is_the_one_the_docs_name_for_the_d5_rules():
     )
     written_by = re.findall(r"bundles written by (\d+\.\d+\.\d+) declare", doc, re.I)
     earlier = re.findall(r"Every earlier version, (\d+\.\d+\.\d+) included", doc)
-    assert rules == [hcd_analysis.__version__] and a3a == [hcd_analysis.__version__], (rules, a3a)
-    assert len(written_by) == 2 and set(written_by) == {hcd_analysis.__version__}, written_by
-    assert earlier and all(e != hcd_analysis.__version__ for e in earlier)
+    assert rules == [D5_VERSION] and a3a == [D5_VERSION], (rules, a3a)
+    assert len(written_by) == 2 and set(written_by) == {D5_VERSION}, written_by
+    assert earlier and all(as_numbers(e) < as_numbers(D5_VERSION) for e in earlier)
     dynamic = (
         '[project]\nname = "x"\ndynamic = ["version"]\n\n[tool.setuptools.dynamic]\n'
         'version = {attr = "hcd_analysis.__version__"}\n'

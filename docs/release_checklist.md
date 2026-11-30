@@ -6,6 +6,10 @@ the model is accepted and named in the code; the code is merged and tagged; the 
 the code package. Every step that publishes waits for the maintainer's approval, and an upload to the package index
 cannot be replaced or withdrawn.
 
+A release of the code alone (the model unchanged) changes one of the three: the model package is not uploaded again,
+`hcd_analysis/published_models.py` and the pin keep their entry, and the model record stays on the GitHub release of
+the model's version. Section 6 and the steps of the model package in section 7 are then left out.
+
 Sections 1 to 6 are what must be true of the release commit. Section 7 is the order of publication.
 
 ## 1. The release commit: version, date and texts
@@ -145,7 +149,7 @@ password or token is stored. Each upload waits for the maintainer's approval in 
        build a commit without a passed nightly run.
 3. [ ] The maintainer creates the GitHub release of the version as a **pre-release**: tag `vX.Y.Z` on the release
        commit, with the three files of the model record attached. Their sizes and sha256 are checked against the
-       acceptance record.
+       acceptance record. For a release of the code alone no file of the model record is attached.
 4. [ ] Rehearsal on the test index, model package: the publishing workflow is started from the tag with package
        `hcd-priya-models`, index `testpypi`, and the five inputs of the model record:
        `release_archive_url` and `reference_url` (the two files on the GitHub release:

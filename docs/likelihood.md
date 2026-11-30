@@ -527,7 +527,7 @@ A research (fold) model of your own, trained without the simulation your mock co
 ## The example download
 
 **It is published with the model release, as a file of the same record:** `hcd_priya_example_download.tar.gz` on
-the [GitHub release of this version](https://github.com/jibanCat/hcd_priya/releases/tag/v1.0.0)
+the GitHub release of the model, [v1.0.0](https://github.com/jibanCat/hcd_priya/releases/tag/v1.0.0)
 (<https://github.com/jibanCat/hcd_priya/releases/download/v1.0.0/hcd_priya_example_download.tar.gz>,
 sha256 `27bd0f96c88ae195175351bbf05468188b8fdf745c99bac9e54bebf571e31d7a`). Unpack it and name the directory with `--download`.
 The download holds the items below, a `README.md`, a
