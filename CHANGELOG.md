@@ -2,7 +2,7 @@
 
 All notable changes to hcd_priya. Versions follow `hcd_analysis.__version__`.
 
-## 1.0.1 (RELEASE_DATE)
+## 1.0.1 (2026-11-30)
 
 A release of the code package only. The trained model is unchanged: `hcd-priya` 1.0.1 requires
 `hcd-priya-models` 1.0.0, and a prediction of the published model is the same as with 1.0.0. The files of the
