@@ -255,8 +255,9 @@ hcd run-one --sim SIMULATION --snap 17 --config config/default.yaml   # one snap
 hcd run-sim --sim SIMULATION --config config/default.yaml             # every snapshot of one simulation
 ```
 
-How the finder works, its settings, its products and the checks of a catalogue are in
-[`docs/pipeline.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/pipeline.md).
+How the finder works, its settings and its products are in
+[`docs/pipeline.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/pipeline.md); the checks of a catalogue are in
+[`docs/bugs_found.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/bugs_found.md).
 
 ---
 
