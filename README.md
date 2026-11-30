@@ -383,7 +383,7 @@ Python are under the MIT licence. `hp.load_published()` finds the model in the i
 the sha256 that `hcd-priya` itself lists for that model version (`hcd_analysis/published_models.py`): for a
 published model the digest comes from the code package, never from the model package, so changed model files are
 refused, and so is a model version this version of the code does not list. That list holds the model release that
-`pyproject.toml` pins: the LF+MF model published with this version of the code. Its files (the release archive,
+`pyproject.toml` pins: the LF+MF model published with version 1.0.0 of the code. Its files (the release archive,
 the reference predictions and the example download) are on the GitHub release of the model, [v1.0.0](https://github.com/jibanCat/hcd_priya/releases/tag/v1.0.0).
 `hp.load_release(release_dir, sha256)` loads a release whose files you hold yourself. To check a model from a fresh
 install, run `python -I -m hcd_analysis.check_release --published`, or with `RELEASE_DIR SHA256` for a release
