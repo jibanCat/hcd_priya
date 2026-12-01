@@ -464,8 +464,8 @@ hcd_analysis/cli/run.py       the `hcd` command-line entry point
 examples/                     the mock-recovery example (examples/mock_recovery.py)
 model_package/                the companion package hcd-priya-models (the trained models; data only)
 config/default.yaml           default pipeline config
-scripts/                      install, SLURM batch, cache build, LOSO sweep, plotting (research; tests/DEFERRED.md
-                              lists the ones that do not run as they stand)
+scripts/                      install, SLURM batch, cache build, LOSO sweep, plotting (research; some assume
+                              retired interfaces, with examples in tests/DEFERRED.md)
 notebooks/tutorial/           the tutorial notebook of the package: the emulator and the public likelihood
 notebooks/tutorials/          five starter notebooks for new students
 tests/                        the test suite; tests/ci_tiers.toml says when CI runs each file
