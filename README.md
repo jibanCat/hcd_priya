@@ -410,8 +410,8 @@ the research code reads.
   are not distributed, and they do not use the emulator:
   [`notebooks/tutorials/README.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/notebooks/tutorials/README.md).
 - The record of bugs found on the catalog/P1D side
-  is in [`docs/bugs_found.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/bugs_found.md) and
-  [`docs/data_layout.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/data_layout.md).
+  is in [`docs/bugs_found.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/bugs_found.md); the layout of the simulation data and of the
+  pipeline's outputs is in [`docs/data_layout.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/data_layout.md).
 - The public validation summaries, all on simulations or mocks: the held-out errors of dN/dX and the CDDF that the
   model carries (`pred.dndx_err`, `pred.cddf_err`); the held-out prediction residual of the class spectra that
   the model carries (`pred.P_class_validation_rms_log`, with every residual vector in the model release and three
