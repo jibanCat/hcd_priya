@@ -126,7 +126,7 @@ own wavenumbers lie below 1e-3 s/km, where training gave less weight (`k_downwei
 - **What "LF+MF" is.** The emulator trained on the low-fidelity (low-resolution) PRIYA simulations, with the
   multi-fidelity correction that calibrates its class spectra to the high-resolution simulations
   ([`docs/models_and_data.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/models_and_data.md); which validation summaries are public is listed under
-  "Status" below). It is the model this package publishes, and
+  "Where to go next" below). It is the model this package publishes, and
   `hp.load_published()` loads it without a name.
 - **Where the model comes from.** The trained model is in a companion package, `hcd-priya-models`, which `hcd-priya`
   requires and pip installs with it. Nothing is downloaded when you load it;
