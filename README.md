@@ -33,8 +33,8 @@ This installs the code and the trained LF+MF model together (the model package i
 downloaded later). The first example of the README then runs as written, with no switch and no warning, and
 `python -I -m hcd_analysis.check_release --published` checks the installed model file by file.
 
-- **The supported install** pins every dependency to the versions the test suite is developed and run with
-  ([`tools/ci/constraints-devenv.txt`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tools/ci/constraints-devenv.txt)), on CPython 3.11: take that file from this
+- **The supported install** pins the dependencies to the versions the test suite is developed and run with
+  ([`tools/ci/constraints-devenv.txt`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tools/ci/constraints-devenv.txt); the file names the six it does not pin), on CPython 3.11: take that file from this
   repository at the release tag and add `-c constraints-devenv.txt` to the pip command.
 - **From a clone, for development and tests.** [`CONTRIBUTING.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/CONTRIBUTING.md) gives the commands. They do not
   use the trained model: continuous integration and the tests build a stand-in model package, a synthetic bundle of
