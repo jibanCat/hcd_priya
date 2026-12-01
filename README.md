@@ -168,7 +168,7 @@ Without any model file, the same calls run on a synthetic bundle (untrained netw
 behaviour, not science): `hcd_analysis.emulator.release_testing.write_synthetic_bundle` writes one that
 `hp.load_bundle` loads, and the tutorial
 [`docs/tutorials/production_and_research_bundles.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/tutorials/production_and_research_bundles.md) walks
-through production and research bundles on synthetic data. Every function named above has a docstring with an
+through production and research bundles on synthetic data. Every function of `hp` named above has a docstring with an
 example that a test runs (for instance `help(hp.Prediction)`).
 
 **Tutorial notebook.** [`notebooks/tutorial/hcd_priya_tutorial.ipynb`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/notebooks/tutorial/hcd_priya_tutorial.ipynb) walks through how to use this emulator.
