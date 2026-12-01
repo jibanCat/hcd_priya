@@ -33,8 +33,8 @@ This installs the code and the trained LF+MF model together (the model package i
 downloaded later). The first example of the README then runs as written, with no switch and no warning, and
 `python -I -m hcd_analysis.check_release --published` checks the installed model file by file.
 
-- **The supported install** pins every dependency to the versions the test suite is developed and run with
-  ([`tools/ci/constraints-devenv.txt`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tools/ci/constraints-devenv.txt)), on CPython 3.11: take that file from this
+- **The supported install** pins the dependencies to the versions the test suite is developed and run with
+  ([`tools/ci/constraints-devenv.txt`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tools/ci/constraints-devenv.txt); the file names the six it does not pin), on CPython 3.11: take that file from this
   repository at the release tag and add `-c constraints-devenv.txt` to the pip command.
 - **From a clone, for development and tests.** [`CONTRIBUTING.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/CONTRIBUTING.md) gives the commands. They do not
   use the trained model: continuous integration and the tests build a stand-in model package, a synthetic bundle of
@@ -126,7 +126,7 @@ own wavenumbers lie below 1e-3 s/km, where training gave less weight (`k_downwei
 - **What "LF+MF" is.** The emulator trained on the low-fidelity (low-resolution) PRIYA simulations, with the
   multi-fidelity correction that calibrates its class spectra to the high-resolution simulations
   ([`docs/models_and_data.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/models_and_data.md); which validation summaries are public is listed under
-  "Status" below). It is the model this package publishes, and
+  "Where to go next" below). It is the model this package publishes, and
   `hp.load_published()` loads it without a name.
 - **Where the model comes from.** The trained model is in a companion package, `hcd-priya-models`, which `hcd-priya`
   requires and pip installs with it. Nothing is downloaded when you load it;
@@ -168,7 +168,7 @@ Without any model file, the same calls run on a synthetic bundle (untrained netw
 behaviour, not science): `hcd_analysis.emulator.release_testing.write_synthetic_bundle` writes one that
 `hp.load_bundle` loads, and the tutorial
 [`docs/tutorials/production_and_research_bundles.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/tutorials/production_and_research_bundles.md) walks
-through production and research bundles on synthetic data. Every function named above has a docstring with an
+through production and research bundles on synthetic data. Every function of `hp` named above has a docstring with an
 example that a test runs (for instance `help(hp.Prediction)`).
 
 **Tutorial notebook.** [`notebooks/tutorial/hcd_priya_tutorial.ipynb`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/notebooks/tutorial/hcd_priya_tutorial.ipynb) walks through how to use this emulator.
@@ -255,8 +255,9 @@ hcd run-one --sim SIMULATION --snap 17 --config config/default.yaml   # one snap
 hcd run-sim --sim SIMULATION --config config/default.yaml             # every snapshot of one simulation
 ```
 
-How the finder works, its settings, its products and the checks of a catalogue are in
-[`docs/pipeline.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/pipeline.md).
+How the finder works, its settings and its products are in
+[`docs/pipeline.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/pipeline.md); the checks of a catalogue are in
+[`docs/bugs_found.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/bugs_found.md).
 
 ---
 
@@ -265,8 +266,8 @@ How the finder works, its settings, its products and the checks of a catalogue a
 Drawn by the scripts in [`scripts/figures/`](https://github.com/jibanCat/hcd_priya/tree/v1.0.1/scripts/figures); the data files are in
 [`docs/figures/data/`](https://github.com/jibanCat/hcd_priya/tree/v1.0.1/docs/figures/data). The class-ratio figure regenerates from the repository alone. The dN/dX
 and CDDF figures need a model with an incidence record; their measured points and the 60
-design points of their bands are in the repository. The model figures are drawn from the model release of this
-version. The full captions and what each figure does not test:
+design points of their bands are in the repository. The model figures are drawn from the published model release
+(1.0.0). The full captions and what each figure does not test:
 [`docs/model_figures.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/model_figures.md). That page also shows the model's held-out prediction residual of
 the class P1D against wavenumber and redshift, and per held-out simulation
 (`scripts/figures/fig_p1d_validation.py`): empirical validation diagnostics, not calibrated predictive
@@ -335,8 +336,8 @@ scope, with the rest of the research code (the catalogue pipeline and training).
 Not in this release:
 
 - **No fit to measured data is supported:** the example fits a simulated mock; any fit to a measurement is the
-  user's, with the data likelihood as documented. The research fits (Stages 3 and 4 of
-  [`docs/pipeline.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/pipeline.md); [`tests/DEFERRED.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tests/DEFERRED.md)) are not part of the release.
+  user's, with the data likelihood as documented. The research fits
+  ([`tests/DEFERRED.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/tests/DEFERRED.md)) are not part of the release.
 - **No HCD fitting, and no model of how the HCD content changes with redshift.** `add_hcd` evaluates any physical
   amplitudes, one per class per redshift, and fits nothing; the incidence law and its priors are research code.
 - **No prediction between snapshot redshifts.** Predictions exist at z = 2.0, 2.2, ..., 5.4 only; an LF+MF prediction
@@ -409,8 +410,8 @@ the research code reads.
   are not distributed, and they do not use the emulator:
   [`notebooks/tutorials/README.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/notebooks/tutorials/README.md).
 - The record of bugs found on the catalog/P1D side
-  is in [`docs/bugs_found.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/bugs_found.md) and
-  [`docs/data_layout.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/data_layout.md).
+  is in [`docs/bugs_found.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/bugs_found.md); the layout of the simulation data and of the
+  pipeline's outputs is in [`docs/data_layout.md`](https://github.com/jibanCat/hcd_priya/blob/v1.0.1/docs/data_layout.md).
 - The public validation summaries, all on simulations or mocks: the held-out errors of dN/dX and the CDDF that the
   model carries (`pred.dndx_err`, `pred.cddf_err`); the held-out prediction residual of the class spectra that
   the model carries (`pred.P_class_validation_rms_log`, with every residual vector in the model release and three
@@ -458,13 +459,13 @@ hcd_analysis/predictor.py     the public predictor: load a model, predict per-cl
 hcd_analysis/likelihood.py    the Gaussian P1D likelihood and the reading and writing of data sets
 hcd_analysis/check_release.py checking an installed model release (python -I -m hcd_analysis.check_release)
 hcd_analysis/                 the catalogue, P1D and CDDF pipeline (catalog.py, p1d.py, cddf.py, ...)
-hcd_analysis/emulator/        the JAX/Equinox emulator and its research inference (see its own README)
+hcd_analysis/emulator/        the JAX/Equinox emulator and its research inference
 hcd_analysis/cli/run.py       the `hcd` command-line entry point
 examples/                     the mock-recovery example (examples/mock_recovery.py)
 model_package/                the companion package hcd-priya-models (the trained models; data only)
 config/default.yaml           default pipeline config
-scripts/                      install, SLURM batch, cache build, LOSO sweep, plotting (research; tests/DEFERRED.md
-                              lists the ones that do not run as they stand)
+scripts/                      install, SLURM batch, cache build, LOSO sweep, plotting (research; some assume
+                              retired interfaces, with examples in tests/DEFERRED.md)
 notebooks/tutorial/           the tutorial notebook of the package: the emulator and the public likelihood
 notebooks/tutorials/          five starter notebooks for new students
 tests/                        the test suite; tests/ci_tiers.toml says when CI runs each file

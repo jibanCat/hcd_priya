@@ -2,7 +2,7 @@
 
 All notable changes to hcd_priya. Versions follow `hcd_analysis.__version__`.
 
-## 1.0.1 (2026-11-30)
+## 1.0.1 (2026-12-01)
 
 A release of the code package only. The trained model is unchanged: `hcd-priya` 1.0.1 requires
 `hcd-priya-models` 1.0.0, and a prediction of the published model is the same as with 1.0.0. The files of the
@@ -36,8 +36,8 @@ v1.0.0.
 - Nine documents that were superseded or described work outside this release: `docs/analysis.md`,
   `docs/clustering_definitions.md`, `docs/figure_guide.md`, `docs/hcd_mf_analysis.md`,
   `docs/multipole_jacobian_explained.md`, `docs/p1d_definition.md`, `docs/release_format.md`,
-  `hcd_analysis/emulator/README.md` (it was shipped inside the package) and
-  `figures/analysis/06_performance_walkthrough/README.md`. Pointers to them in docstrings and comments are removed.
+  `hcd_analysis/emulator/README.md` and `figures/analysis/06_performance_walkthrough/README.md`. Pointers to them in
+  docstrings and comments are removed.
 
 ## 1.0.0 (2026-11-19)
 
